@@ -1,0 +1,8 @@
+What I Have Learned 
+
+Using the Command Line to create, navigate, copy, and delete files and folders.
+Understanding the difference between Absolute and Relative Paths.
+Understanding Version Control and its importance in tracking changes and recovering previous versions.
+Understanding the difference between Git and GitHub.
+Using basic Git commands and uploading projects and updates to GitHub.
+Using Visual Studio Code instead of Notepad for syntax highlighting, error detection, and its integrated terminal.
