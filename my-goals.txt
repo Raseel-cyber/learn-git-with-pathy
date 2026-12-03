@@ -1,0 +1,2 @@
+My Next Goal:
+Build my first API-based web application and publish it on GitHub as part of my cybersecurity portfolio.
